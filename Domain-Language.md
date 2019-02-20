@@ -1,16 +1,16 @@
-Alien
+Alien: Typical common enemies, shoots missiles at the player.
 
-Wave
+Wave: Large group of aliens comprised of multiple wings
 
-Squadron
+Wing: Medium-sized group of aliens comprised of multiple squadrons, multiple wings make up a wave
 
-Wing
+Squadron: Small group of aliens of the same type, multiple squadrons comprise a wing
 
-Missile
+Missile: Projectiles fired by both sides
 
-Fort
+Fort: Protective forts from space invaders
 
-UFO
+UFO: Ship that flies across the top of the screen from Space Invaders
 
 Ship: Player ship
 
